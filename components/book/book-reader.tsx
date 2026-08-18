@@ -8,6 +8,7 @@ import { PageContent } from "./page-content"
 import { ProgressIndicator } from "./progress-indicator"
 import { MusicPlayer } from "./music-player"
 import { CustomCursor } from "./custom-cursor"
+import { BackgroundParticles, HeartShower } from "./special-effects"
 
 type Phase = "cover" | "opening" | "reading" | "closing" | "end"
 
@@ -85,6 +86,8 @@ export function BookReader() {
       onTouchEnd={onTouchEnd}
     >
       <CustomCursor />
+      <BackgroundParticles />
+      <HeartShower active={phase === "reading" && index === TOTAL_PAGES - 2} />
       <MusicPlayer src={bookMeta.music} />
 
       {/* halos de lumière douce animés derrière le livre */}
