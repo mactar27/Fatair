@@ -1,7 +1,4 @@
 {
   "buildCommand": "next build",
-  "outputDirectory": ".next",
-  "deploymentProtection": {
-    "vercelAuthentication": false
-  }
+  "outputDirectory": ".next"
 }
